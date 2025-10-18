@@ -1,7 +1,7 @@
 # Caesar Cipher — Encryption & Decryption
 
 **SkillCraft Technology — Internship Task 1**  
-Author: **Pati Akshith**
+Author: **Pati Akshit**
 
 ## 🔐 Description
 A simple Python program implementing the **Caesar Cipher** algorithm to encrypt and decrypt text. Supports both uppercase and lowercase letters and preserves non-alphabet characters unchanged.
@@ -18,3 +18,4 @@ A simple Python program implementing the **Caesar Cipher** algorithm to encrypt 
 ## ▶️ Usage
 ```bash
 python caesar_cipher.py
+

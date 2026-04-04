@@ -1,6 +1,5 @@
 # Caesar Cipher — Encryption & Decryption
-
-**SkillCraft Technology — Internship Task 1**  
+  
 Author: **Pati Akshit**
 
 ## 🔐 Description
